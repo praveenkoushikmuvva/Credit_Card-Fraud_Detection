@@ -8,26 +8,21 @@ The final output is a trained Random Forest model and a Python script that can b
 
 ## 📋 Project Features
 
-- **Exploratory Data Analysis (EDA):**  
-  Deep dive into anonymized features (`V1-V28`), `Time`, and `Amount` to uncover fraud patterns.
+- **Exploratory Data Analysis (EDA):** Deep dive into anonymized features (`V1-V28`), `Time`, and `Amount` to uncover fraud patterns.
 
-- **Creative Feature Engineering:**  
-  Creation of new, impactful features (`Hour`, `Log_Amount`, `Business_Hours`) to improve model performance.
+- **Creative Feature Engineering:** Creation of new, impactful features (`Hour`, `Log_Amount`, `Business_Hours`) to improve model performance.
 
-- **Advanced Modeling:**  
-  Comparison of multiple algorithms (`Logistic Regression`, `Random Forest`, `XGBoost`) and selection of the best performer.
+- **Advanced Modeling:** Comparison of multiple algorithms (`Logistic Regression`, `Random Forest`, `XGBoost`) and selection of the best performer.
 
-- **Threshold Optimization:**  
-  Fine-tuning the model's decision threshold to maximize fraud detection (Recall) for better business outcomes.
+- **Threshold Optimization:** Fine-tuning the model's decision threshold to maximize fraud detection (Recall) for better business outcomes.
 
-- **Production-Ready Script:**  
-  A reusable Python script (`src/predict.py`) to make predictions on new data.
+- **Production-Ready Script:** A reusable Python script (`src/predict.py`) to make predictions on new data.
 
 ---
 
 ## 📂 Project Structure
 ```bash
-fraud-detection-project/
+Credit_Card-Fraud_Detection/
 │
 ├── data/
 │ ├── raw/
@@ -70,8 +65,8 @@ Follow these instructions to set up the project environment and run the notebook
 Clone the repository:
 
 ```bash
-git clone <https://github.com/parthivkola/Credit-Card-Fraud-Detection.git>
-cd fraud-detection-project
+git clone [https://github.com/praveenkoushikmuvva/Credit_Card-Fraud_Detection.git](https://github.com/praveenkoushikmuvva/Credit_Card-Fraud_Detection.git)
+cd Credit_Card-Fraud_Detection
 ```
 
 Create and activate a virtual environment:
